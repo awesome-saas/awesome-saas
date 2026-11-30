@@ -98,6 +98,7 @@
 * **[Squarespace](https://squarespace.com)** – Website builder with modern templates.
 * **[Ghost](https://ghost.org)** – Headless CMS and publishing platform.
 * **[Strapi](https://strapi.io)** – Customizable open-source headless CMS with APIs.
+* **[ChinaBrandPath Importer Workbench](https://tools.chinabrandpath.com/)** – Free browser-local toolkit for WCO HS lookup, DDP/CIF/FOB landed-cost modeling, ISO 2859-1 AQL inspection planning, and China USCC supplier verification ([1,190-brand USCC benchmark](https://chinabrandpath.com/guides/chinese-export-brands-direct-manufacturer-vs-oem-uscc-benchmark/)).
 
 ### AI, Automation & No-Code Tools
 
