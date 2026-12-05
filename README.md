@@ -98,6 +98,7 @@
 * **[Squarespace](https://squarespace.com)** – Website builder with modern templates.
 * **[Ghost](https://ghost.org)** – Headless CMS and publishing platform.
 * **[Strapi](https://strapi.io)** – Customizable open-source headless CMS with APIs.
+* **[Cachecool](https://cache.cool)** – Self-hostable website builder for small-business sites, with finished templates and a field editor.
 
 ### AI, Automation & No-Code Tools
 
