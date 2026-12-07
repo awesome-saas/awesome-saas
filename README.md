@@ -68,6 +68,7 @@
 
 * **[Stripe](https://stripe.com)** – Powerful APIs for payments, billing, and global commerce.
 * **[Paddle](https://paddle.com)** – Revenue delivery platform for SaaS with tax compliance.
+* **[Pocketsflow](https://www.pocketsflow.com)** – Merchant of record for digital products, subscriptions and software licenses, with global tax and payouts in 160+ countries.
 * **[Chargebee](https://chargebee.com)** – Subscription billing and revenue operations.
 * **[Recurly](https://recurly.com)** – Subscription management and billing platform.
 * **[Zoho Books](https://zoho.com/books)** – Online accounting for small businesses.
