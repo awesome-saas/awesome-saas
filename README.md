@@ -7,6 +7,8 @@
 
 ### Productivity & Collaboration
 
+- [LaunchFilter](https://launchfilter.com) - Audited database of 766 startup directories and 56 non-directory ecosystems with 6-month traffic history and badge trap checks.
+
 *Top Productivity Tools:* **[Awesome Productivity Tools](https://github.com/ProductivityDirectory/awesome-productivity-tools)**
 
 * **[Notion](https://www.notion.so)** – All‑in‑one workspace for docs, databases, and collaboration.
