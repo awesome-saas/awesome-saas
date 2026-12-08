@@ -68,6 +68,7 @@
 
 * **[Stripe](https://stripe.com)** – Powerful APIs for payments, billing, and global commerce.
 * **[Paddle](https://paddle.com)** – Revenue delivery platform for SaaS with tax compliance.
+* **[IMBA Wallet](https://imbawallet.com)** – USDT-funded virtual Visa/Mastercard cards (Apple/Google Pay), 150+ country travel eSIMs, and B2B Ed25519 API/MCP for SaaS & AI agent spending.
 * **[Chargebee](https://chargebee.com)** – Subscription billing and revenue operations.
 * **[Recurly](https://recurly.com)** – Subscription management and billing platform.
 * **[Zoho Books](https://zoho.com/books)** – Online accounting for small businesses.
