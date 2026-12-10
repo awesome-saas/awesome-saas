@@ -99,6 +99,10 @@
 * **[Ghost](https://ghost.org)** – Headless CMS and publishing platform.
 * **[Strapi](https://strapi.io)** – Customizable open-source headless CMS with APIs.
 
+### Scheduling & Booking
+
+* **[Rimal Studio Booking](https://booking-web-nza4.onrender.com)** – Bilingual (Arabic/English) appointment-booking system with live availability, instant confirmation, and automatic reminders. Open-source under MIT, self-hostable with Docker.
+
 ### AI, Automation & No-Code Tools
 
 *More:* **[Awesome AI Tools](https://github.com/mahseema/awesome-ai-tools)**, **[Awesome Workflow Automation](https://github.com/dariubs/awesome-workflow-automation)**
