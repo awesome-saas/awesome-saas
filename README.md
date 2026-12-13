@@ -63,6 +63,7 @@
 * **[Heap](https://heap.io)** – Auto-track user behavior without writing code.
 * **[Matomo](https://matomo.org)** – Privacy-respecting alternative to Google Analytics.
 * **[PostHog](https://posthog.com)** – Open-source analytics with session recording and feature flags.
+* **[TrustAnalytics](https://www.trustcomponent.com/en/products/analytics)** – EU-hosted website analytics with cookieless traffic tracking, events, and conversion reporting.
 
 ### Finance, Billing & Subscriptions
 
