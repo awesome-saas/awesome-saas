@@ -23,6 +23,7 @@
 
 ### CRM & Sales
 
+* **[FairValid](https://fairvalid.com)** – Email verification and business-contact lookup through dashboard, REST API and hosted MCP; account required, 300 shared free credits monthly.
 * **[HubSpot](https://hubspot.com)** – CRM with marketing, sales, and customer service tools.
 * **[Salesforce](https://salesforce.com)** – Enterprise CRM with sales and customer platforms.
 * **[Pipedrive](https://pipedrive.com)** – Pipeline-focused CRM for sales teams.
