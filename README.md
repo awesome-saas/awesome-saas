@@ -14,6 +14,7 @@
 * **[Asana](https://asana.com)** – Workflow management tool for tracking team tasks and goals.
 * **[ClickUp](https://clickup.com)** – Productivity platform for docs, tasks, goals, and team chat.
 * **[Basecamp](https://basecamp.com)** – Simple all-in-one toolkit for remote project teams.
+* **[Schoolifly](https://schoolifly.com)** – Operations system for flight schools: flight log, balances, schedules and RAV.
 * **[Airtable](https://airtable.com)** – Flexible spreadsheet‑meets‑database for teams.
 * **[Coda](https://coda.io)** – Powerful docs that combine tables, apps, and automation.
 * **[Miro](https://miro.com)** – Collaborative whiteboard tool for brainstorming and workshops.
