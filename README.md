@@ -89,6 +89,7 @@
 * **[Clerk.dev](https://clerk.com)** – User management and authentication for React apps.
 * **[Firebase Auth](https://firebase.google.com/products/auth)** – Easy-to-use authentication for web and mobile apps.
 * **[AWS Cognito](https://aws.amazon.com/cognito)** – User sign-in and access control via AWS.
+* **[Dmarcor](https://dmarcor.com)** – DMARC, SPF, and DKIM monitoring with change alerts and aggregate report dashboards.
 
 ### CMS & E-Commerce
 
