@@ -119,6 +119,7 @@
 * **[Altern](https://altern.ai)** – Find AI alternatives to popular software tools.
 * **[The Marketing Newsletter](https://themarketingnewsletter.org)** – Curated marketing news, insights, and tools weekly.
 * **[Marketinguys](https://marketinguys.com)** - Find a marketer for your SaaS
+* **[SaaS Facts](https://saasfacts.org/)** - Open research data and API for vendor-stated SaaS facts (not a product listing); CC BY 4.0 downloads at /data/.
 
 ---
 
