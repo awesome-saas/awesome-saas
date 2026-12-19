@@ -7,6 +7,7 @@
 
 ### Productivity & Collaboration
 
+* **[IsDownNow](https://isdownnow.com/)** – Free real-time website status checker and live outage monitor covering 3,226+ online services.
 *Top Productivity Tools:* **[Awesome Productivity Tools](https://github.com/ProductivityDirectory/awesome-productivity-tools)**
 
 * **[Notion](https://www.notion.so)** – All‑in‑one workspace for docs, databases, and collaboration.
