@@ -42,6 +42,7 @@
 * **[MailerLite](https://mailerlite.com)** – Email builder with automation, forms, and segmentation.
 * **[Drip](https://drip.com)** – E-commerce focused CRM and email marketing.
 * **[GetResponse](https://getresponse.com)** – Email and marketing automation platform with webinar tools.
+* **[Momentum AI Managed Agents](https://agents.needmomentum.com)** - Managed 24/7 AI operators for lead response, qualification, booking, and CRM workflow automation with human oversight.
 
 ### Developer & API Tools
 
