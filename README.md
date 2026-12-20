@@ -30,6 +30,7 @@
 * **[Copper CRM](https://copper.com)** – CRM that integrates seamlessly with Google Workspace.
 * **[Close.com](https://close.com)** – Sales CRM to boost outbound communications and deals.
 * **[Freshsales](https://freshworks.com/freshsales)** – AI-powered CRM with 360° customer view.
+* **[traxy](https://traxy.ai)** - AI GTM engine for B2B teams to find B2B leads, run ICP prospecting via MCP, and execute LinkedIn and email outbound with optional user approval.
 
 ### Marketing & Email Automation
 
