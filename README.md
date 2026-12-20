@@ -10,6 +10,7 @@
 *Top Productivity Tools:* **[Awesome Productivity Tools](https://github.com/ProductivityDirectory/awesome-productivity-tools)**
 
 * **[Notion](https://www.notion.so)** – All‑in‑one workspace for docs, databases, and collaboration.
+* **[ReMynd](https://remyndai.com)** – macOS desktop app that gives your computer local photographic memory for you and your AI agents, with local transcription and MCP support.
 * **[Trello](https://trello.com)** – Visual project management using boards, cards, and checklists.
 * **[Asana](https://asana.com)** – Workflow management tool for tracking team tasks and goals.
 * **[ClickUp](https://clickup.com)** – Productivity platform for docs, tasks, goals, and team chat.
