@@ -63,6 +63,7 @@
 * **[Heap](https://heap.io)** – Auto-track user behavior without writing code.
 * **[Matomo](https://matomo.org)** – Privacy-respecting alternative to Google Analytics.
 * **[PostHog](https://posthog.com)** – Open-source analytics with session recording and feature flags.
+* **[Wildcard](https://trywildcard.ai)** – Identifies the humans and AI agents visiting a B2B SaaS website and shows how they navigate it.
 
 ### Finance, Billing & Subscriptions
 
