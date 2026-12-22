@@ -41,6 +41,7 @@
 * **[Moosend](https://moosend.com)** – Affordable email marketing for growing businesses.
 * **[MailerLite](https://mailerlite.com)** – Email builder with automation, forms, and segmentation.
 * **[Drip](https://drip.com)** – E-commerce focused CRM and email marketing.
+* **[Uplift Sales](https://upliftsales.com.au)** – B2B outbound sales and multi-channel lead generation systems for SaaS and service teams.
 * **[GetResponse](https://getresponse.com)** – Email and marketing automation platform with webinar tools.
 
 ### Developer & API Tools
