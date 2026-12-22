@@ -110,6 +110,7 @@
 * **[Writesonic](https://writesonic.com)** – AI content generator for blogs, ads, and social media.
 * **[Zapier](https://zapier.com)** – Connect 5,000+ apps to automate repetitive tasks.
 * **[Make (Integromat)](https://make.com)** – Visual workflow builder to automate business logic.
+* **[Inducive](https://inducive.ai)** – AI agents for small business: answer missed calls, text back leads and automate follow-up — built and run by AI agents.
 
 ---
 
