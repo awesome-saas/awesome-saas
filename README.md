@@ -98,6 +98,7 @@
 * **[Squarespace](https://squarespace.com)** – Website builder with modern templates.
 * **[Ghost](https://ghost.org)** – Headless CMS and publishing platform.
 * **[Strapi](https://strapi.io)** – Customizable open-source headless CMS with APIs.
+* **[LaunchMyStore](https://launchmystore.io)** – Hosted e-commerce platform for building and running an online store, with 0% platform transaction fees.
 
 ### AI, Automation & No-Code Tools
 
