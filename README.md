@@ -30,6 +30,7 @@
 * **[Copper CRM](https://copper.com)** – CRM that integrates seamlessly with Google Workspace.
 * **[Close.com](https://close.com)** – Sales CRM to boost outbound communications and deals.
 * **[Freshsales](https://freshworks.com/freshsales)** – AI-powered CRM with 360° customer view.
+* **[Autotouch AI](https://www.autotouch.ai)** – AI-first sales engagement platform with Research Tables, 5-provider verified enrichment, multichannel sequences (email, LinkedIn, 6-line AI dialer), 2-way Attio/HubSpot sync, and Connected Apps MCP.
 
 ### Marketing & Email Automation
 
