@@ -112,6 +112,7 @@
 * **[Make (Integromat)](https://make.com)** – Visual workflow builder to automate business logic.
 
 ---
+- **[NeoUGC](https://neougc.com/)** - Multi-model native-audio AI UGC video ad studio (15 models, shot-by-shot remakes, automatic silent-scene refunds, remote MCP server, and 9 free browser-local tools).
 
 ## 📄 Additional Resources
 
