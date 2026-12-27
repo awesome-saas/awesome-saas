@@ -45,6 +45,7 @@
 
 ### Developer & API Tools
 
+* **[CalcSlate](https://calcslate.org)** – Free online calculators, including an AI API cost calculator; calculations run locally, no sign-up required.
 * **[Postman](https://postman.com)** – Collaboration platform for API testing and development.
 * **[SwaggerHub](https://swagger.io/tools/swaggerhub)** – API design and documentation collaboration suite.
 * **[RapidAPI](https://rapidapi.com)** – Hub to discover and connect with thousands of APIs.
