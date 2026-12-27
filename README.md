@@ -42,6 +42,7 @@
 * **[MailerLite](https://mailerlite.com)** – Email builder with automation, forms, and segmentation.
 * **[Drip](https://drip.com)** – E-commerce focused CRM and email marketing.
 * **[GetResponse](https://getresponse.com)** – Email and marketing automation platform with webinar tools.
+* **[Sofia](https://www.sofia-post.com/en)** – Social media scheduling with AI captions drafted from WhatsApp photos.
 
 ### Developer & API Tools
 
