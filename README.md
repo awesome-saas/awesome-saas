@@ -105,6 +105,7 @@
 
 * **[OpenAI](https://openai.com)** – AI research and tools like GPT-4 and DALL·E.
 * **[RunwayML](https://runwayml.com)** – Creative tools for generative AI in video and media.
+* **[LobbyClip](https://www.lobbyclip.com/)** – Turn two photos of friends, couples or pets into short duo AI videos; pay per video without a subscription.
 * **[Jasper AI](https://jasper.ai)** – AI writing assistant for marketing and content creation.
 * **[Copy.ai](https://copy.ai)** – Generate marketing copy, product descriptions, and ads with AI.
 * **[Writesonic](https://writesonic.com)** – AI content generator for blogs, ads, and social media.
