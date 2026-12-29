@@ -72,6 +72,7 @@
 * **[Recurly](https://recurly.com)** – Subscription management and billing platform.
 * **[Zoho Books](https://zoho.com/books)** – Online accounting for small businesses.
 * **[QuickBooks Online](https://quickbooks.intuit.com)** – Accounting, invoicing, and expense tracking.
+* **[QuickSinq](https://quicksinq.com/)** – Review supported PayPal Business transactions before posting to Wave Accounting, with sales and fees recorded separately. Requires a Wave Pro or Wave Advisor plan.
 
 ### Customer Support & Live Chat
 
