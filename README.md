@@ -72,6 +72,7 @@
 * **[Recurly](https://recurly.com)** – Subscription management and billing platform.
 * **[Zoho Books](https://zoho.com/books)** – Online accounting for small businesses.
 * **[QuickBooks Online](https://quickbooks.intuit.com)** – Accounting, invoicing, and expense tracking.
+- [TrackDealSignal](https://www.trackdealsignal.com/) - B2B SaaS renewal tracking & written notice-cutoff alerts with an open CC BY 4.0 benchmark dataset (Zenodo DOI: `10.5281/zenodo.25711518`) and read-only [MCP server](https://github.com/shixinquanwpx-design/trackdealsignal-mcp).
 
 ### Customer Support & Live Chat
 
