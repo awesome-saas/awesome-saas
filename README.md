@@ -72,6 +72,7 @@
 * **[Recurly](https://recurly.com)** – Subscription management and billing platform.
 * **[Zoho Books](https://zoho.com/books)** – Online accounting for small businesses.
 * **[QuickBooks Online](https://quickbooks.intuit.com)** – Accounting, invoicing, and expense tracking.
+* **[ChargebackDesk](https://thechargebackdesk.com)** – Stripe chargeback and dispute workflow: inspect disputes, gather evidence, and review responses.
 
 ### Customer Support & Live Chat
 
