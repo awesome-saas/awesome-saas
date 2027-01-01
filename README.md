@@ -81,6 +81,7 @@
 * **[Crisp.chat](https://crisp.chat)** – Multilingual live chat with shared inbox and CRM.
 * **[Tidio](https://tidio.com)** – Chatbots and live chat for boosting conversions.
 * **[LiveChat](https://livechat.com)** – Customer messaging platform with built-in analytics.
+* **[ChatPine](https://chatpine.com/)** – Website chat with help-center answers and live handoff to a shared inbox.
 
 ### Authentication & Security
 
