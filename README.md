@@ -30,6 +30,7 @@
 * **[Copper CRM](https://copper.com)** – CRM that integrates seamlessly with Google Workspace.
 * **[Close.com](https://close.com)** – Sales CRM to boost outbound communications and deals.
 * **[Freshsales](https://freshworks.com/freshsales)** – AI-powered CRM with 360° customer view.
+* **[obop](https://github.com/SpaceCorps/obop)** – Open-source CRM for tracking leads and turning sales quotes into orders and invoices.
 
 ### Marketing & Email Automation
 
