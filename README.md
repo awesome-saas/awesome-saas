@@ -10,6 +10,7 @@
 *Top Productivity Tools:* **[Awesome Productivity Tools](https://github.com/ProductivityDirectory/awesome-productivity-tools)**
 
 * **[Notion](https://www.notion.so)** – All‑in‑one workspace for docs, databases, and collaboration.
+* **[WhiteLabelSaaS](https://whitelabelsaas.io)** – Curated B2B directory of 90+ white-label SaaS platforms for agencies with wholesale margins, 5-point leak audits, and a free reseller calculator.
 * **[Trello](https://trello.com)** – Visual project management using boards, cards, and checklists.
 * **[Asana](https://asana.com)** – Workflow management tool for tracking team tasks and goals.
 * **[ClickUp](https://clickup.com)** – Productivity platform for docs, tasks, goals, and team chat.
